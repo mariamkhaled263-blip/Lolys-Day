@@ -1,0 +1,110 @@
+body {
+    font-family: Arial;
+    background: #ffe6f0;
+    text-align: center;
+    margin: 0;
+}
+
+/* Login */
+.login-box {
+    margin-top: 100px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #ff4d88;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+    width: 100%;              /* FIX: full grid cell */
+    box-sizing: border-box;   /* FIX: prevents overflow issues */
+
+    overflow: hidden;
+}
+
+/* Image */
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* Hover */
+.card:hover img {
+    transform: scale(1.08);
+}
+
+/* Text */
+.card p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.surprise-btn {
+    margin: 30px;
+    padding: 12px 25px;
+    font-size: 16px;
+    background: #ff4d88;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.surprise-btn:hover {
+    transform: scale(1.05);
+    background: #ff2f73;
+}
+
+.big-message {
+    max-width: 600px;
+    margin: 30px auto;
+    font-size: 18px;
+    line-height: 1.6;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+/* Mobile */
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .card img {
+        height: 250px;
+    }
+}
